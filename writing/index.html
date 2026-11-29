@@ -303,6 +303,12 @@ font-style: italic;
 color: var(--text-muted);
 }
 
+.post-body a {
+color: var(--purple-light);
+text-decoration: underline;
+text-underline-offset: 3px;
+}
+
 .post-signature {
 margin-top: 3rem;
 padding-top: 1.5rem;
@@ -408,6 +414,7 @@ transition: color 0.2s;
 <li><a href="https://collect.glovej.ca">collect</a></li>
 <li><a href="/writing" class="active">write</a></li>
 <li><a href="#">reading</a></li>
+<li><a href="/outings">outings</a></li>
 <li><a href="#">quotes</a></li>
 <li><a href="#">sell</a></li>
 </ul>
@@ -515,7 +522,8 @@ return `<figure class="post-image"><img src="${src}" alt="${alt}" loading="lazy"
 function inlineRender(text) {
 return text
 .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+.replace(/\*([^*]+)\*/g, '<em>$1</em>')
+.replace(/(^|[\s>(])(https?:\/\/[^\s<)]+?)([.,;:!?]*)(?=$|[\s<)])/g, '$1<a href="$2">$2</a>$3');
 }
 
 function renderParagraph(block) {

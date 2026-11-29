@@ -1,0 +1,284 @@
+{
+  "title": "Outings",
+  "intro": "A running log of getting out of the house and doing a thing. Hikes, markets, shows, and the odd shop, mostly around Ottawa. Some weeks it's with Darlene, some weeks I'm on my own, and a couple of weeks I'm the one selling. It started in October as a way to spend less of the weekend on the couch with a phone. These are short notes and photos in the order they happened, and where there's a full piece, there's a link to it.",
+  "outings": [
+    {
+      "id": "w01-geek-market",
+      "week": 1,
+      "date": "2026-10-03",
+      "title": "Geek Market",
+      "type": "market-show",
+      "place": "Nepean Sportsplex",
+      "who": "Solo, about two hours",
+      "note": "First time back in years, and it's much bigger than I remembered. About half the vendors were show regulars I knew from when I sold or went to more of these. The other half I'd never seen.\n\nMoney was tight, so the plan was to walk the rows, not shop. Going solo helped. No one waiting, no pressure to get through it and be done. For the first time in a long time I stood at one table and went through every box (half-price books) and left with a stack, some for me, some for resale. That was my comic fill for the day, so I walked past the other comic tables. Everything else I liked, I had to decide: come back to it or let it go. A couple of things were gone when I went back. That's life at a show, and it's a decent test. If missing out doesn't feel bad, it wasn't that important.\n\nThe Pin Nook stood out. It sells only pins, mostly Disney, and it's curated. I'd only ever seen bowls of old legion pins at markets and antique shows. I've collected lapel pins since I was a kid: souvenirs from family trips, then Olympic pins from Calgary '88 on, with a bias for hockey and the Coca-Cola sponsor ones. Disney pins came later, trading with the kids at the parks and on the cruise ship. I didn't know there was enough of a market to fill a show table. I want to dig mine out again. With collecting, that desire comes and goes.\n\nI did bring one thing home: two 3D printed magnets from Toynado Toys, a G.I. Joe logo and a Boba Fett helmet. Joe is a flashback to childhood, Boba Fett is still one of my main collections, and magnets are what I always bought when we travelled. They went on the storage room wall with the rest of my geek magnets.",
+      "photos": [
+        {
+          "src": "images/w01-geek-market/magnet-2360.jpg",
+          "alt": "A 3D printed Boba Fett helmet magnet in green, red and white",
+          "caption": "Boba Fett, from Toynado Toys"
+        },
+        {
+          "src": "images/w01-geek-market/magnet-2361.jpg",
+          "alt": "A 3D printed G.I. Joe logo magnet",
+          "caption": "G.I. Joe, same table"
+        }
+      ]
+    },
+    {
+      "id": "w02-river-loop-fall-market",
+      "week": 2,
+      "date": "2026-10-10",
+      "title": "Downtown river loop and the Fall Market",
+      "type": "outdoors",
+      "place": "Parliament Hill, the Ottawa River paths and Robert Plante Nursery",
+      "who": "With Darlene, about 5 km on foot",
+      "note": "The first real push on the plan: get out, get some exercise, enjoy the city. I'd seen a post somewhere about a beautiful fall walk of about 5 km, so we tried it.\n\nWe parked at World Exchange Plaza and walked to Parliament Hill, around the west side, then down the stairs behind it to the riverside path. We've been to Parliament, the locks and Major's Hill Park plenty of times, but I'd never gone down those stairs. At the bottom is a path right on the water, where people can run along the river instead of through the suburbs. We followed it west and crossed the bridge into Gatineau. I'd never thought about walking across, and there's the same kind of path on the other side. We followed it to the next bridge, crossed back, and came up past the locks beside the Château Laurier. Coffee and a sandwich at Les Moulins de Provence.\n\nWe were a bit early for the colours. The trees along the river hadn't turned yet, though they were good elsewhere. It didn't matter much. I can see us doing this walk regularly. Head into the market for lunch, stop at Major's Hill Park to relax, or grab a coffee at Little Victories on the way in or out. It will be done again.\n\nThen back to the east end for the Fall Market at Robert Plante Nursery, 200+ vendors. It was busy, and when it's busy some people are unaware of everyone around them. I'm used to that. It wasn't Christmas market busy, so we could get to the vendors without fighting for a spot or moving with a crowd we couldn't steer. We picked up homemade fudge. Our son was home from Toronto for the weekend, so buying maple for him was the easy excuse, though it was probably more about us.",
+      "photos": [
+        {
+          "src": "images/w02-river-loop/parliament-from-river.jpg",
+          "alt": "Parliament Hill seen across the Ottawa River under a blue sky",
+          "caption": "Parliament from the Gatineau side"
+        },
+        {
+          "src": "images/w02-river-loop/river-view.jpg",
+          "alt": "The Ottawa River with the Hill and downtown beyond it, trees just starting to turn",
+          "caption": "Still early for colour"
+        },
+        {
+          "src": "images/w02-river-loop/river-skyline.jpg",
+          "alt": "The downtown Ottawa skyline across the river",
+          "caption": "Looking back across the river"
+        }
+      ]
+    },
+    {
+      "id": "w03-mer-bleue",
+      "week": 3,
+      "date": "2026-10-17",
+      "title": "Mer Bleue bog hike",
+      "type": "outdoors",
+      "place": "Mer Bleue Conservation Area",
+      "who": "With Darlene, about 3 km",
+      "note": "Morning hike, about 3 km. Sunny, with a cold wind. The wind was a funny balance: the side of you facing the sun stayed warm while the wind cut through the other side. The colours had turned this time, unlike the river the week before.\n\nI liked being out on the boardwalk. It's something different from forest trails, which I like too. The level ground gives you a clear view back at the tree line with nothing in the way, so you really see the colours. Some very unusual trees grow in the bog, ones that can handle the acidic soil. No dogs allowed.\n\nNot a long walk, but it was good to get out while we still can.",
+      "photos": [
+        {
+          "src": "images/w03-mer-bleue/boardwalk.jpg",
+          "alt": "A wooden boardwalk through the bog with tamarack trees under a blue sky",
+          "caption": "The boardwalk"
+        },
+        {
+          "src": "images/w03-mer-bleue/bog.jpg",
+          "alt": "Golden tamarack and low bog shrubs under a blue sky",
+          "caption": "Tamarack in the bog"
+        },
+        {
+          "src": "images/w03-mer-bleue/reeds.jpg",
+          "alt": "Dry reeds beside a boardwalk with red and orange trees on the horizon",
+          "caption": "The tree line, nothing in the way"
+        },
+        {
+          "src": "images/w03-mer-bleue/maples.jpg",
+          "alt": "Sunlight through orange and yellow maple leaves",
+          "caption": "Maples on the trail"
+        }
+      ]
+    },
+    {
+      "id": "w03-gedfest",
+      "week": 3,
+      "date": "2026-10-17",
+      "title": "GEDFest at Overflow Brewing",
+      "type": "gig",
+      "place": "Overflow Brewing Co.",
+      "who": "With Darlene",
+      "note": "GEDfest is a celebration held in a lot of places across Canada in honour of Gord Downie, with cover bands playing the Tragically Hip. Ottawa's band was Little Bones, at Overflow Brewing. It's the second concert I've seen at Overflow. The room is big enough to draw a decent crowd and small enough to stay personable, and it makes the crowd feel bigger than it is. Everyone seemed to have a great time. The money raised went to the Slay Society, an Ottawa charity that supports families and caregivers dealing with glioblastoma, the cancer Gord had.\n\nIt's hard to say what the Hip mean to me. They were the Canadian band in my late high school and university years, when I wasn't a follower of music. I just knew the songs. Then I paid attention to the lyrics and realized they were Canadian. I don't think we understood the Canadian content rules, because I was always surprised to hear a band was Canadian. So many of their songs hit a chord with my Canadian roots: hockey, prime ministers, and most of all \"Wheat Kings,\" for a kid who grew up on the prairies where our junior team was the Brandon Wheat Kings.\n\nTwo concerts stand out. One was early in the Corel Centre's life, now Canadian Tire Centre. A friend who worked at CD Warehouse got a group of us tickets the minute they went on sale, sixth row centre on the floor. We got there early and tried all the promotional drinks at the bar. The other was the retirement tour, back in the same building with Darlene, at the top of the 300s with only a couple of beers. It was an emotional night, as was watching the final show on TV soon after. Their music resonates, and so does Gord's influence on the Canadian persona, his work raising the visibility of Indigenous issues, and the fact that he was an all-around good human being.",
+      "photos": [
+        {
+          "src": "images/w03-gedfest/gedfest-2026.jpg",
+          "alt": "The GEDfest YOW 2026 logo, a round design with the Peace Tower and a feather quill",
+          "caption": "GEDfest YOW 2026"
+        }
+      ]
+    },
+    {
+      "id": "w03-nostalgia-show",
+      "week": 3,
+      "date": "2026-10-18",
+      "title": "Ottawa Nostalgia and Collectibles Show",
+      "type": "market-show",
+      "place": "Nepean Sportsplex",
+      "who": "Solo",
+      "note": "Early start after the late night. This show runs more like an antique market than a geek show. There were collections of lighters from the 50s, old metal gas station signs, and plenty of toys that were before my time or weren't the big pop culture hits but still dredged up memories. There were toys and a few comics from my own childhood too, but I get that at a lot of the collector shows. I can't imagine anyone walking through without stopping to say \"I remember that\" or \"My dad had one of those.\" It was a great selection of memories on tables, and for sale.\n\nI considered a couple of items. With where the budget is, they weren't necessary, and nothing spoke to me enough that I had to have it.\n\nThe only reason I have a picture is the plate. It's a partner to two figurines Darlene has that were her Nanna's. They've been on our cabinet since Nanna passed, and they're the thing Darlene always remembered about visiting her. I took the picture and sent it to her.\n\nA few dealers were talking about a much bigger show a few hours away in Quebec, and they were heading there in a couple of weeks. That's one more on my list to make plans for someday.",
+      "photos": [
+        {
+          "src": "images/w03-nostalgia/vintage-crate-poster.jpg",
+          "alt": "Poster for the Ottawa Nostalgia and Collectibles Show on Sunday October 18, 2026",
+          "caption": "The show poster"
+        },
+        {
+          "src": "images/w03-nostalgia/plate.jpg",
+          "alt": "A decorative plate showing an old woman selling balloons",
+          "caption": "The plate that matched Darlene's figurines"
+        }
+      ]
+    },
+    {
+      "id": "w04-carbide-willson",
+      "week": 4,
+      "date": "2026-10-22",
+      "title": "Carbide Willson ruins hike",
+      "type": "outdoors",
+      "place": "Gatineau Park",
+      "who": "With Darlene, about 4.5 km",
+      "note": "Darlene took her birthday off on Thursday, so the week's outing started early. We've hiked Gatineau Park in the fall many times, but never this route, about 4.5 km out to the Carbide Willson ruins.\n\nGoing on a Thursday made the difference. We used to do Gatineau on Thanksgiving weekend with the kids, which was insane. Still beautiful, but insane. This time the trails were light and there were stretches where you were truly alone, and that peace is what I've always liked about being out in nature. It was the end of the season, so most of the leaves were already a blanket on the ground. The best moment was when a big gust of wind came through and the leaves came down out of the trees like snow, floating down to join the carpet.\n\nI didn't know the story before we got there. Thomas Willson built a carbide plant in these woods, and reading the signs and seeing what's left of it was part of the point of experiencing where you live. It's quite something. It's hard to picture how he got the supplies in there to build it in those days. Today you'd have to pave over the whole park to build something that size.\n\nThe only downside of a weekday was driving home in rush hour.",
+      "photos": [
+        {
+          "src": "images/w04-carbide-willson/trail.jpg",
+          "alt": "A trail through a yellow and orange forest covered in fallen leaves",
+          "caption": "The trail, most leaves already down"
+        },
+        {
+          "src": "images/w04-carbide-willson/falls.jpg",
+          "alt": "Water tumbling over rocks in a stream, with stone walls above",
+          "caption": "The falls below the plant"
+        },
+        {
+          "src": "images/w04-carbide-willson/ruins.jpg",
+          "alt": "The stone ruins of the carbide plant beside a curved concrete structure in the woods",
+          "caption": "What's left of the plant"
+        },
+        {
+          "src": "images/w04-carbide-willson/willson-sign.jpg",
+          "alt": "An interpretive sign about Thomas Leopold Willson at the Carbide Willson ruins",
+          "caption": "The Willson sign"
+        }
+      ]
+    },
+    {
+      "id": "w04-absolute-comedy",
+      "week": 4,
+      "date": "2026-10-23",
+      "title": "Absolute Comedy",
+      "type": "gig",
+      "place": "Absolute Comedy, Ottawa",
+      "who": "With Darlene, then friends",
+      "note": "A late show, so we had dinner on our own first, then a drink near the club with long-time friends and some of their friends. That started the evening on a social note. Then we could all turn everything off, put our focus in one place and enjoy the show.\n\nStandup isn't something I go to often, but a good laugh is always a good thing, and we certainly had some. The added benefit of a comedy show is that phones stay in pockets for the whole set. Not every outing needs to be into nature. The point is getting out of the house, putting the phone down, and enjoying the city you live in and the life going on around you.",
+      "photos": []
+    },
+    {
+      "id": "w05-orleans-show",
+      "week": 5,
+      "date": "2026-10-31",
+      "title": "Orleans Comic Book & Novelty Show",
+      "type": "market-show",
+      "place": "Orleans",
+      "who": "Selling as RTF Collectibles",
+      "note": "This one I mostly didn't see, because I was behind the table all day. That's fine. It keeps the wallet in the pocket. I was selling as RTF Collectibles at the Orleans Comic Book & Novelty Show, two halls in a mall. A different view of a local market: this time I'm on the other side of the table.\n\nYou can't compare a mall show to a geek market. The audience is different, and that's by design. It's free and local, so anyone can stop in: families checking it out, people who were in the mall anyway. It also keeps costs down, so you can sell cheaper items and let them take up space. For me that made it a day for moving volume, not bringing in dollars, and I sold a lot of $1 comics from boxes that hadn't been out before. I have one or two shows' worth of that new-to-town stock left before it goes stale. Sales were decent overall.\n\nYou never know what someone is looking for. I sold a Supergirl bobblehead I'd had for a while and wasn't sure would move, and right after, someone came back asking if I'd sold it. I brought everything I had on Dr. Doom and advertised it, and sold one item. At a bigger, more focused con that stuff moves. It's just a different audience.\n\nMy favourite sale was a woman who loves the Titans and was just getting into the comics. She went back and forth on which series to get and ended up with 87 books from the dollar bin. The other conversation that stands out was with a dealer who came by because he saw my store name on the poster and had to make sure I was the same guy he'd started at shows with, back when it was a round of Geek Garage Sales.",
+      "photos": [
+        {
+          "src": "images/w05-orleans-show/rtf-table.jpg",
+          "alt": "The RTF Collectibles table in a mall hall, with boxes of comics along the front",
+          "caption": "The RTF Collectibles table"
+        }
+      ]
+    },
+    {
+      "id": "w06-sport-card-expo",
+      "week": 6,
+      "date": "2026-11-05",
+      "date_end": "2026-11-08",
+      "title": "Sport Card Expo, Toronto",
+      "type": "market-show",
+      "place": "International Centre, Mississauga",
+      "who": "Selling as RTF Collectibles, with the dealer friends from the show",
+      "note": "I wasn't in Ottawa this weekend. I was selling as RTF Collectibles at the Sport Card Expo, the largest sports card show in Canada. It runs twice a year at the International Centre, Thursday to Sunday, so it's a drive up Wednesday and home Monday. The show keeps growing and now takes up most of the halls. I'm sure it's only behind the National in size, and with the corporate booths taking so much space at the National, this may be the largest collection of dealers at any show. I don't get out from behind the table much, so there's not a lot more to report on the show itself. It's big, it's busy, and if the crowds were any indication the card hobby is healthy.\n\nI didn't really break the rules. I was out and off my phone, I just wasn't taking in Ottawa. A vacation is a good excuse, and this wasn't technically one since I was working, but it's my twice-a-year reconnection with a very good group of friends, and that's another excellent mental health helper. So it counts. We spend the days together at the show and the evenings eating together, supper at 8 or 9 pm being the only meal of the weekend. On the way home I stopped Sunday night to see an old friend from high school. It was a relaxing visit, unlike a lot of the short ones lately. That makes four times I've seen him this year, which might be more than the decade before that. Catching up with old friends at this stage of life matters more and more.",
+      "photos": [
+        {
+          "src": "images/w06-toronto/case-1.jpg",
+          "alt": "A display case full of graded and autographed hockey cards",
+          "caption": "Some of what was in the case"
+        },
+        {
+          "src": "images/w06-toronto/case-2.jpg",
+          "alt": "A second display case of hockey cards in graded holders"
+        },
+        {
+          "src": "images/w06-toronto/case-3.jpg",
+          "alt": "A third display case of hockey cards, many with autographs or jersey patches"
+        }
+      ]
+    },
+    {
+      "id": "w07-book-sale",
+      "week": 7,
+      "date": "2026-11-14",
+      "title": "Skipped the Christmas market, hit a school book sale",
+      "type": "shopping",
+      "place": "Robert Plante Nursery (skipped), then a school book sale",
+      "who": "With Darlene",
+      "note": "We tried to get to the Christmas market at Robert Plante Saturday morning. The traffic backups and how far away people were parking told us how busy it would be, so we passed. Since then we've seen posts complaining about how packed it was, so I think we made the right call. I don't understand the complaining. You knew what you were in for. You could turn away like we did, or go in knowing what it would be like. Sometimes I'm fine with crowds, other times I'm just not feeling it.\n\nI had another small thing on the to-do list, so we stopped at a school book sale instead. I came home with four hardcovers, one about Canada and three Asimov books I'd always intended to read, plus a couple of other novels that looked interesting. I also couldn't walk past a comic box without digging in. Nothing of real value, but this is the kind of place that occasionally has the big wins, so you have to look.\n\nMore book reviews are a plan, but only because getting back to reading is. That makes my backlog 9 or 10 books, with another 10 on my Christmas wish list, so I'd better get to it.",
+      "photos": [
+        {
+          "src": "images/w07-book-sale/haul.jpg",
+          "alt": "A stack of hardcover and paperback books and comics from a school book sale, including Asimov and Pratchett titles",
+          "caption": "The book sale haul"
+        }
+      ]
+    },
+    {
+      "id": "w07-art-and-souls",
+      "week": 7,
+      "date": "2026-11-15",
+      "title": "Art & Souls Boutique and the Maker House popup",
+      "type": "shopping",
+      "place": "Bourget and Place d'Orléans",
+      "who": "With Darlene",
+      "note": "A new storefront opened in Bourget selling creator goods. They ran a market at Cumberland Village this summer, which Darlene set up at, so that's how we knew about it. It's just starting out and it's a bit of a hike from Ottawa, but I'm supportive of anyone trying to start something local, and they're trying to help other local artisans too. I wish there were a venue for more things like this closer into the city. Unfortunately the better location would make the overhead too high for something that's just getting started.\n\nOn the way back into town we stopped at the Maker House popup in Place d'Orléans. It's a favourite store when we get down to Wellington St, so a local popup in our end of town seemed like a good place to start the Christmas shopping. It was. We picked up some gifts, and being in the mall and thinking Christmas led to a bit more shopping. A good head start is done, and we should be able to minimize online shopping for Christmas this year.",
+      "photos": []
+    },
+    {
+      "id": "w08-byward-tree",
+      "week": 8,
+      "date": "2026-11-20",
+      "title": "Byward Market tree and dinner at The Grand",
+      "type": "food-drink",
+      "place": "Byward Market",
+      "who": "With Darlene",
+      "note": "We had plans for the first night of the Ottawa Christmas Market at Lansdowne. I even said we should leave early because it would be busy. Of course I got busy and didn't leave early. As we got closer it was clear there was no way we'd park anywhere near it, and we should have taken transit. We were already downtown with the car, so turning around wasn't an option. We deferred the market to next week to avoid opening weekend chaos and went to the Byward Market to see the tree that was lit the day before.\n\nNot a lot was going on for Christmas in the Byward Market on a Friday, but the market was busy. Someone forgot to tell everyone in Ottawa that we're a sleepy city. Dinner at The Grand, then a Beavertail, and we called it a night.\n\nThe lesson is to take transit. The other takeaway is a good one: there are obviously a lot of people already getting out and visiting what's going on in this city, and I may be late to this kind of thing. We also go to the big things, the ones on the news and in your face. There are plenty of smaller things you could do too.",
+      "photos": [
+        {
+          "src": "images/w08-byward-tree/tree.jpg",
+          "alt": "Josh and Darlene in front of the lit Christmas tree in the Byward Market at night",
+          "caption": "The Byward Market tree"
+        }
+      ]
+    },
+    {
+      "id": "w08-hintonburg",
+      "week": 8,
+      "date": "2026-11-21",
+      "title": "Hintonburg on Wellington Street",
+      "type": "shopping",
+      "place": "Hintonburg: The Record Centre, Maker House, The Spaniel's Tale Bookstore, Nostalgia Warehouse",
+      "who": "Solo",
+      "note": "I had an urge to check out a store I'd never made it to and get some Christmas shopping in at the same time. That meant a trip to Hintonburg and a walk down Wellington on another unseasonably warm November day.\n\nThe Record Centre came first. I found the exact Roger Whittaker Christmas album my dad used to play every Christmas. Then Maker House, for a lot of unique Canadian-made gift ideas. Props to Hintonburg for the Shop Canadian signs all down the street.\n\nThen The Spaniel's Tale Bookstore. Books at Christmas is a regular in our family, and after seeing the news about their customer-driven store move I had to check it out. I ticked off a lot of Christmas items and supported local at the same time. The natural bias is that Indigo is huge and has everything, but you can pack an awful lot of books into a smaller store, and they do a real job of curating them. I kept seeing books and topics I wanted to learn more about. I'd be reading and learning constantly if I could sustain myself that way. I think I can spend almost as much time at Spaniel's Tale as I used to in Indigo, so I'll be doing more of that.\n\nThe last stop was the one that kept sitting on my to-do list: Nostalgia Warehouse. It's what it sounds like. The warehouse is small, but it's crammed with stuff and has a maze through the rows: comics, toys, cards, magazines, posters, promo merchandise, you name it. It follows the multi-vendor flea market approach, with a lot of individuals downsizing their collections. It's an interesting trip down memory lane, which is why I wanted to drop in. Nothing major caught my eye this time, but I can see how that will constantly change.\n\nIt ties to the Art & Souls point from last week. This is a space in a much better trafficked area, but it's a side entrance on an old, run-down building, and it's jam-packed to the roof everywhere. You need a lot of inventory, even in a bad location, to cover those costs. I've always thought I'd love to start a modern antique market for collectibles, with individually managed booths. If I could do anything for a living, it might be that, and I'd read books while I'm on duty.",
+      "photos": [
+        {
+          "src": "images/w08-hintonburg/whittaker-album.jpg",
+          "alt": "The cover of The Roger Whittaker Christmas Album, A Time for Peace, a close-up of Whittaker with snow on his beard",
+          "caption": "The exact album, from The Record Centre"
+        },
+        {
+          "src": "images/w08-hintonburg/wellington-west.jpg",
+          "alt": "A lamp post on Wellington Street with a Shop Canadian banner on a grey morning",
+          "caption": "Wellington West"
+        },
+        {
+          "src": "images/w08-hintonburg/shop-canadian-banner.jpg",
+          "alt": "A Shop Canadian banner reading Your neighbourhood to shop Canadian, Wellington West",
+          "caption": "The Shop Canadian signs down the street"
+        }
+      ]
+    }
+  ]
+}

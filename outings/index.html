@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="A running log of weekend outings: hikes, markets, shows, and the odd shop." />
+<meta name="theme-color" content="#7c28e0" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<title>Outings — glovej.ca</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+--purple: #7c28e0;
+--purple-light: #9b4ff0;
+--bg: #0d0b14;
+--bg-card: #13101f;
+--bg-card-hover: #1a1530;
+--text: #e8e4f0;
+--text-muted: #9b94b0;
+--border: #2a2240;
+--theme-mental-health: #a78bfa;
+--theme-life-memory: #60a5fa;
+--theme-collecting: #34d399;
+--theme-work-career: #f59e0b;
+--theme-culture-opinion: #f87171;
+}
+
+body {
+font-family: 'Space Grotesk', sans-serif;
+background: #0d0b14;
+background-color: #0d0b14;
+color: #e8e4f0;
+min-height: 100vh;
+line-height: 1.6;
+}
+
+/* NAV */
+nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 1.25rem 2rem;
+border-bottom: 1px solid var(--border);
+position: sticky;
+top: 0;
+background: rgba(13, 11, 20, 0.92);
+backdrop-filter: blur(12px);
+z-index: 100;
+}
+
+.nav-logo {
+font-size: 1rem;
+font-weight: 600;
+color: var(--text);
+text-decoration: none;
+letter-spacing: 0.02em;
+}
+
+.nav-links {
+display: flex;
+gap: 1.75rem;
+list-style: none;
+}
+
+.nav-links a {
+color: var(--text-muted);
+text-decoration: none;
+font-size: 0.875rem;
+font-weight: 500;
+letter-spacing: 0.03em;
+transition: color 0.2s;
+}
+
+.nav-links a:hover, .nav-links a.active { color: var(--text); }
+
+/* PAGE HEADER */
+.page-header {
+padding: 4rem 0 2.5rem;
+border-bottom: 1px solid var(--border);
+}
+
+.page-eyebrow {
+font-size: 0.75rem;
+font-weight: 600;
+letter-spacing: 0.12em;
+text-transform: uppercase;
+color: var(--purple-light);
+margin-bottom: 1rem;
+}
+
+.page-header h1 {
+font-family: 'Playfair Display', serif;
+font-size: clamp(1.8rem, 4vw, 2.75rem);
+line-height: 1.2;
+font-weight: 700;
+margin-bottom: 0.75rem;
+}
+
+.page-header p {
+font-size: 1rem;
+color: var(--text-muted);
+line-height: 1.7;
+}
+
+/* FILTERS */
+.filters-bar {
+padding: 1.5rem 0;
+display: flex;
+gap: 0.5rem;
+flex-wrap: wrap;
+align-items: center;
+}
+
+.filter-label {
+font-size: 0.75rem;
+font-weight: 600;
+letter-spacing: 0.08em;
+text-transform: uppercase;
+color: var(--text-muted);
+margin-right: 0.5rem;
+}
+
+.filter-btn {
+background: none;
+border: 1px solid var(--border);
+color: var(--text-muted);
+padding: 0.35rem 0.9rem;
+border-radius: 999px;
+font-family: 'Space Grotesk', sans-serif;
+font-size: 0.8rem;
+font-weight: 500;
+cursor: pointer;
+transition: all 0.2s;
+}
+
+.filter-btn:hover {
+border-color: var(--purple);
+color: var(--text);
+}
+
+.filter-btn.active {
+background: var(--purple);
+border-color: var(--purple);
+color: #fff;
+}
+/* OUTING TYPE COLOURS (filter buttons and pills) */
+.filter-btn[data-type="outdoors"].active { background: #064e3b; border-color: #34d399; color: #34d399; }
+.filter-btn[data-type="market-show"].active { background: #451a03; border-color: #f59e0b; color: #f59e0b; }
+.filter-btn[data-type="gig"].active { background: #450a0a; border-color: #f87171; color: #f87171; }
+.filter-btn[data-type="shopping"].active { background: #1e3a5f; border-color: #60a5fa; color: #60a5fa; }
+.filter-btn[data-type="food-drink"].active { background: #4c1d95; border-color: #a78bfa; color: #a78bfa; }
+
+.type-pill {
+font-size: 0.7rem;
+font-weight: 600;
+letter-spacing: 0.06em;
+text-transform: uppercase;
+padding: 0.2rem 0.6rem;
+border-radius: 999px;
+border: 1px solid;
+}
+.type-outdoors { color: #34d399; border-color: #064e3b; background: rgba(52,211,153,0.08); }
+.type-market-show { color: #f59e0b; border-color: #451a03; background: rgba(245,158,11,0.08); }
+.type-gig { color: #f87171; border-color: #450a0a; background: rgba(248,113,113,0.08); }
+.type-shopping { color: #60a5fa; border-color: #1e3a5f; background: rgba(96,165,250,0.08); }
+.type-food-drink { color: #a78bfa; border-color: #4c1d95; background: rgba(167,139,250,0.08); }
+
+/* LOG LAYOUT */
+.outings-container { padding: 0 0 5rem; }
+
+/* PAGE LAYOUT: sticky jump list on the left, log on the right */
+html { scroll-behavior: smooth; }
+.layout { max-width: 1120px; margin: 0 auto; padding: 0 2rem; display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 3rem; align-items: start; }
+.jump { position: sticky; top: 5.5rem; max-height: calc(100vh - 6.5rem); overflow-y: auto; padding: 4.25rem 0 1.5rem; font-size: 0.8rem; scrollbar-width: thin; }
+.jump-label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.9rem; }
+.jump-week { margin-bottom: 1rem; }
+.jump-week-head { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--purple-light); margin-bottom: 0.3rem; }
+.jump a { display: block; padding: 0.3rem 0 0.3rem 0.75rem; border-left: 2px solid var(--border); color: var(--text-muted); text-decoration: none; line-height: 1.35; transition: color 0.15s, border-color 0.15s; }
+.jump a:hover { color: var(--text); }
+.jump a.current { color: var(--text); border-left-color: var(--purple); }
+.jump a .jump-date { display: block; font-size: 0.7rem; opacity: 0.75; }
+.jump-select { display: none; width: 100%; margin: 0 0 1.25rem; padding: 0.6rem 0.75rem; background: var(--bg-card); color: var(--text); border: 1px solid var(--border); border-radius: 8px; font: inherit; font-size: 0.85rem; }
+@media (max-width: 900px) {
+.layout { display: block; padding: 0 1.25rem; }
+.jump { display: none; }
+.jump-select { display: block; }
+}
+.log-count { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+
+.week { border-top: 1px solid var(--border); padding: 2rem 0 0.75rem; }
+.week-head { display: flex; align-items: baseline; gap: 0.9rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
+.week-num { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--purple-light); }
+.week-dates { font-size: 0.8rem; color: var(--text-muted); }
+
+.outing {
+background: var(--bg-card);
+border: 1px solid var(--border);
+border-radius: 10px;
+padding: 1.5rem 1.6rem;
+margin-bottom: 1rem;
+scroll-margin-top: 5rem;
+}
+.outing:target { border-color: var(--purple); }
+
+.outing-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; margin-bottom: 0.7rem; }
+.outing-date { font-size: 0.78rem; color: var(--text-muted); font-weight: 500; }
+.outing-detail { font-size: 0.78rem; color: var(--text-muted); }
+
+.outing-title {
+font-family: 'Playfair Display', serif;
+font-size: 1.3rem;
+font-weight: 700;
+line-height: 1.3;
+margin-bottom: 0.7rem;
+}
+
+.outing-note p { font-size: 0.95rem; color: var(--text); line-height: 1.75; margin-bottom: 1rem; max-width: 620px; }
+.outing-note p:last-child { margin-bottom: 0; }
+.outing-note em { font-style: italic; color: var(--text-muted); }
+
+.outing-photos { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1.25rem 0 0.25rem; }
+.outing-photos figure { flex: 1 1 240px; margin: 0; }
+.outing-photos img { width: 100%; display: block; border-radius: 8px; }
+.outing-photos figcaption { font-size: 0.8rem; color: var(--text-muted); margin-top: 0.6rem; text-align: center; }
+
+.outing-link { margin-top: 1.1rem; }
+.outing-link a { color: var(--purple-light); text-decoration: none; font-weight: 600; font-size: 0.875rem; transition: color 0.2s; }
+.outing-link a:hover { color: var(--text); }
+
+.empty-state { padding: 3rem 0; color: var(--text-muted); font-size: 0.95rem; }
+
+/* FOOTER */
+footer {
+border-top: 1px solid var(--border);
+padding: 1.5rem 2rem;
+display: flex;
+justify-content: space-between;
+align-items: center;
+max-width: 1120px;
+margin: 0 auto;
+flex-wrap: wrap;
+gap: 1rem;
+}
+
+footer p { font-size: 0.8rem; color: var(--text-muted); }
+.footer-links { display: flex; gap: 1.25rem; }
+.footer-links a {
+font-size: 0.8rem;
+color: var(--text-muted);
+text-decoration: none;
+transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--text); }
+</style>
+</head>
+<body>
+
+<nav>
+<a href="https://glovej.ca/" class="nav-logo">glovej.ca</a>
+<ul class="nav-links">
+<li><a href="https://collect.glovej.ca">collect</a></li>
+<li><a href="/writing">write</a></li>
+<li><a href="/reading">reading</a></li>
+<li><a href="/outings" class="active">outings</a></li>
+<li><a href="#">quotes</a></li>
+<li><a href="#">sell</a></li>
+</ul>
+</nav>
+
+<div class="layout">
+<aside class="jump" id="jump" aria-label="Jump to an outing" hidden>
+<p class="jump-label">Jump to</p>
+<div id="jump-list"></div>
+</aside>
+<div class="main-col">
+<div class="page-header" id="page-header">
+<p class="page-eyebrow">Josh Glover — glovej</p>
+<h1 id="page-title">Outings</h1>
+<p id="page-intro" hidden></p>
+</div>
+
+<div class="filters-bar" id="filters-bar">
+<span class="filter-label">filter</span>
+<button class="filter-btn active" data-type="all">All</button>
+<button class="filter-btn" data-type="outdoors">Outdoors</button>
+<button class="filter-btn" data-type="market-show">Market or show</button>
+<button class="filter-btn" data-type="gig">Gig</button>
+<button class="filter-btn" data-type="shopping">Shopping</button>
+<button class="filter-btn" data-type="food-drink">Food and drink</button>
+</div>
+
+<div class="outings-container" id="outings-container">
+<select class="jump-select" id="jump-select" aria-label="Jump to an outing"></select>
+<p class="log-count" id="log-count"></p>
+<div id="outing-list"></div>
+</div>
+</div>
+</div>
+
+<footer>
+<p>© Josh Glover — glovej.ca</p>
+<div class="footer-links">
+<a href="https://instagram.com/gl0vej">@gl0vej</a>
+<a href="https://instagram.com/gl0vej_collects">@gl0vej_collects</a>
+</div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d9948f14b12649328ae26fc0097e944d"}'></script><!-- End Cloudflare Web Analytics -->
+
+<script>
+const TYPE_LABELS = {
+'outdoors': 'Outdoors',
+'market-show': 'Market or show',
+'gig': 'Gig',
+'shopping': 'Shopping',
+'food-drink': 'Food and drink'
+};
+
+let outings = [];
+let activeType = 'all';
+
+function esc(s) {
+return String(s == null ? '' : s)
+.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function inline(text) {
+return esc(text)
+.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+}
+
+function parseDate(s) { return new Date(s + 'T12:00:00'); }
+
+function dayLabel(s) {
+return parseDate(s).toLocaleDateString('en-CA', { weekday: 'short', month: 'short', day: 'numeric' });
+}
+
+function rangeLabel(a, b, withYear) {
+const A = parseDate(a), B = parseDate(b || a);
+const year = withYear ? ', ' + B.getFullYear() : '';
+if (A.toDateString() === B.toDateString()) {
+return A.toLocaleDateString('en-CA', { month: 'short', day: 'numeric' }) + year;
+}
+const mA = A.toLocaleDateString('en-CA', { month: 'short' });
+const mB = B.toLocaleDateString('en-CA', { month: 'short' });
+if (mA === mB && A.getFullYear() === B.getFullYear()) {
+return `${mA} ${A.getDate()}–${B.getDate()}${year}`;
+}
+return `${mA} ${A.getDate()} – ${mB} ${B.getDate()}${year}`;
+}
+
+function photoSrc(src) {
+return /^(https?:)?\//.test(src) ? src : '/outings/' + src;
+}
+
+function renderNote(note) {
+return String(note || '').trim().split(/\n\n+/).filter(Boolean)
+.map(p => `<p>${inline(p).replace(/\n/g, '<br>')}</p>`).join('');
+}
+
+function renderPhotos(photos) {
+if (!photos || !photos.length) return '';
+const figs = photos.map(p => {
+const cap = p.caption ? `<figcaption>${esc(p.caption)}</figcaption>` : '';
+return `<figure><img src="${esc(photoSrc(p.src))}" alt="${esc(p.alt || '')}" loading="lazy">${cap}</figure>`;
+}).join('');
+return `<div class="outing-photos">${figs}</div>`;
+}
+
+function renderLink(link) {
+if (!link || !link.url) return '';
+const label = link.label || 'Read the full piece';
+return `<div class="outing-link"><a href="${esc(link.url)}">${esc(label)} →</a></div>`;
+}
+
+function renderOuting(o) {
+const when = o.date_end && o.date_end !== o.date ? rangeLabel(o.date, o.date_end, false) : dayLabel(o.date);
+const details = [o.place, o.who].filter(Boolean).map(esc).join(' · ');
+return `
+<article class="outing" id="outing-${esc(o.id)}">
+<div class="outing-meta">
+<span class="outing-date">${esc(when)}</span>
+<span class="type-pill type-${esc(o.type)}">${esc(TYPE_LABELS[o.type] || o.type)}</span>
+${details ? `<span class="outing-detail">${details}</span>` : ''}
+</div>
+<h2 class="outing-title">${esc(o.title)}</h2>
+<div class="outing-note">${renderNote(o.note)}</div>
+${renderPhotos(o.photos)}
+${renderLink(o.link)}
+</article>`;
+}
+
+function renderList() {
+const filtered = activeType === 'all' ? outings : outings.filter(o => o.type === activeType);
+const list = document.getElementById('outing-list');
+const count = document.getElementById('log-count');
+
+if (filtered.length === 0) {
+count.textContent = '';
+list.innerHTML = '<p class="empty-state">' + (outings.length ? 'Nothing in this category yet.' : 'Nothing logged yet.') + '</p>';
+buildJump([]);
+return;
+}
+
+const byWeek = new Map();
+filtered.forEach(o => {
+if (!byWeek.has(o.week)) byWeek.set(o.week, []);
+byWeek.get(o.week).push(o);
+});
+
+const weeks = [...byWeek.keys()].sort((a, b) => b - a);
+count.textContent = `${filtered.length} ${filtered.length === 1 ? 'outing' : 'outings'} across ${weeks.length} ${weeks.length === 1 ? 'weekend' : 'weekends'}`;
+
+list.innerHTML = weeks.map(w => {
+const items = byWeek.get(w).slice().sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id));
+const start = items.map(o => o.date).sort()[0];
+const end = items.map(o => o.date_end || o.date).sort().slice(-1)[0];
+return `
+<section class="week" id="week-${w}">
+<div class="week-head">
+<span class="week-num">Week ${w}</span>
+<span class="week-dates">${esc(rangeLabel(start, end, true))}</span>
+</div>
+${items.map(renderOuting).join('')}
+</section>`;
+}).join('');
+buildJump(weeks.map(w => ({
+week: w,
+items: byWeek.get(w).slice().sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id))
+})));
+}
+
+function shortDate(iso) {
+const d = new Date(iso + 'T00:00:00');
+return d.toLocaleDateString('en-CA', { month: 'short', day: 'numeric' });
+}
+
+let spy = null;
+function buildJump(groups) {
+const aside = document.getElementById('jump');
+const box = document.getElementById('jump-list');
+const sel = document.getElementById('jump-select');
+if (spy) { spy.disconnect(); spy = null; }
+if (!groups.length) { aside.hidden = true; sel.innerHTML = ''; sel.style.display = 'none'; box.innerHTML = ''; return; }
+aside.hidden = false;
+sel.style.display = '';
+box.innerHTML = groups.map(g => {
+const start = g.items.map(o => o.date).sort()[0];
+const end = g.items.map(o => o.date_end || o.date).sort().slice(-1)[0];
+return `<div class="jump-week"><div class="jump-week-head">Week ${g.week} · ${esc(rangeLabel(start, end, false))}</div>` +
+g.items.map(o => `<a href="#outing-${esc(o.id)}" data-id="outing-${esc(o.id)}">${esc(o.title)}<span class="jump-date">${esc(shortDate(o.date))}</span></a>`).join('') + '</div>';
+}).join('');
+sel.innerHTML = '<option value="">Jump to an outing…</option>' + groups.map(g =>
+`<optgroup label="Week ${g.week}">` + g.items.map(o => `<option value="outing-${esc(o.id)}">${esc(shortDate(o.date))} · ${esc(o.title)}</option>`).join('') + '</optgroup>'
+).join('');
+
+const links = [...box.querySelectorAll('a')];
+const setCurrent = id => links.forEach(a => a.classList.toggle('current', a.dataset.id === id));
+const articles = [...document.querySelectorAll('.outing')];
+const visible = new Set();
+if ('IntersectionObserver' in window) {
+spy = new IntersectionObserver(entries => {
+entries.forEach(e => { if (e.isIntersecting) visible.add(e.target.id); else visible.delete(e.target.id); });
+const first = articles.find(a => visible.has(a.id));
+if (first) {
+setCurrent(first.id);
+const cur = box.querySelector('a.current');
+if (cur) { const r = cur.getBoundingClientRect(), b = aside.getBoundingClientRect(); if (r.top < b.top + 60 || r.bottom > b.bottom - 20) cur.scrollIntoView({ block: 'nearest' }); }
+}
+}, { rootMargin: '-90px 0px -55% 0px' });
+articles.forEach(a => spy.observe(a));
+}
+}
+
+document.getElementById('jump-select').addEventListener('change', e => {
+const id = e.target.value;
+if (!id) return;
+const el = document.getElementById(id);
+if (el) { history.replaceState(null, '', '#' + id); el.scrollIntoView(); }
+e.target.value = '';
+});
+
+document.querySelectorAll('.filter-btn').forEach(btn => {
+btn.addEventListener('click', () => {
+document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+btn.classList.add('active');
+activeType = btn.dataset.type;
+renderList();
+});
+});
+
+async function loadOutings() {
+try {
+const res = await fetch('/outings/outings.json');
+const data = await res.json();
+outings = data.outings || [];
+if (data.title) document.getElementById('page-title').textContent = data.title;
+if (data.intro) {
+const intro = document.getElementById('page-intro');
+intro.textContent = data.intro;
+intro.hidden = false;
+}
+renderList();
+if (window.location.hash) {
+const el = document.getElementById(window.location.hash.slice(1));
+if (el) el.scrollIntoView();
+}
+} catch (e) {
+document.getElementById('outing-list').innerHTML = '<p class="empty-state">Nothing logged yet.</p>';
+}
+}
+
+loadOutings();
+</script>
+
+</body>
+</html>
