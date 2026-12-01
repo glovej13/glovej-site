@@ -279,6 +279,49 @@
           "caption": "The Shop Canadian signs down the street"
         }
       ]
+    },
+    {
+      "id": "w09-christmas-market",
+      "week": 9,
+      "date": "2026-11-27",
+      "title": "Ottawa Christmas Market, 613 Flea and a pricey hot chocolate",
+      "type": "market-show",
+      "place": "Lansdowne Park",
+      "who": "With Darlene",
+      "note": "The deferred visit from last week. This time we left early and got there early. Of course it was raining, so it wasn't busy at all and we could have arrived whenever. We were hungry and the market wasn't quite open yet, so dinner came first at Local Public Eatery. They had a new holiday drink menu, so we had to try it. We've been in the festive spirit early this year with the markets, so we kept it going.\n\nAfter dinner it was still raining, but not too bad. We walked through the main market for a look. Like we'd heard, it's mostly food and drink, and since we'd just eaten, that wasn't a great fit. We moved on to 613 Flea, set up in the Horticulture Building because of construction in their usual space. It's a smaller venue, vendors are alternating in, and it seemed tighter on table space. I spoke briefly with @thegusottawa, who was set up beside me at the Orleans Comic Book & Novelty Show. He has a great, varied collection of collectible memories: plenty to bring you back to your childhood, plus Ottawa-specific nostalgia. We made our way through the rest as we usually do, finding items that start memories and conversation. The pickups were a Christmas present, so we won't go into that, plus the memory item: a vendor selling old school glass Christmas tree ornaments, the kind you'd break a few of every year. Darlene and I have always liked the dwindling supply of our originals, so even though these aren't from our childhood, it was nice to refresh the supply.\n\nWith 613 done, we went back outside for the section we hadn't seen yet. More food and drink vendors and a tent seating area. We were up for drinks and dessert, so we settled on Viral Hot Chocolates, boozy edition. Given the sugar, we skipped dessert. It was good and the marshmallow ring added something, but viral seems to also mean expensive, so let's say it was pricey. We checked out every booth selling something, since we still had shopping left, but only 6 or 7 vendors were in that category. We got a couple of other small gifts, took some pictures and left as the rain was finally stopping.\n\nThe takeaway is to treat this market as an event, not a shopping trip. Go hang out, sample some different foods (don't eat first) and have a drink or two. That works better when the weather is nicer and you have someone to share the night with. Going on a night 613 Flea was on gave us more shopping and entertainment options under cover.",
+      "photos": [
+        {
+          "src": "images/w09-christmas-market/tree.jpg",
+          "alt": "A tall Christmas tree covered in lights and glowing snowflakes in front of a yellow building at the Ottawa Christmas Market at night",
+          "caption": "The tree at the Ottawa Christmas Market"
+        },
+        {
+          "src": "images/w09-christmas-market/xmas-sign.jpg",
+          "alt": "A large light-up #XMAS sign on a red platform beside a market tent",
+          "caption": "The #XMAS sign"
+        },
+        {
+          "src": "images/w09-christmas-market/gift.jpg",
+          "alt": "Darlene in a toque and scarf standing in a giant light-up gift box with red and white lights",
+          "caption": "Darlene at the light-up gift"
+        },
+        {
+          "src": "images/w09-christmas-market/hot-chocolate.jpg",
+          "alt": "Two pink cups of hot chocolate topped with toasted marshmallow, whipped cream and candy cane pieces, with striped straws, held in front of a lit evergreen",
+          "caption": "The Viral Hot Chocolates, boozy edition"
+        }
+      ]
+    },
+    {
+      "id": "w09-orleans-arts-market",
+      "week": 9,
+      "date": "2026-11-28",
+      "title": "Orleans Holiday Arts Market",
+      "type": "market-show",
+      "place": "Shenkman Centre, Orleans",
+      "who": "With Darlene",
+      "note": "Still in search of one more Christmas present, the kind where you have no list and need to find something that fits. Markets and homemade items are good for that, so we went to the Shenkman Centre for something close to home. The Orleans Holiday Arts Market leans toward handmade goods, so it's a strong option for the hard-to-buy-for person. We were successful and picked up a couple more gifts, which basically ticks off the Christmas shopping. Finishing early tends to mean you spend more as you keep finding things, but we'll see how we do.",
+      "photos": []
     }
   ]
 }
