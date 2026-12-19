@@ -88,5 +88,14 @@
     "fiction": true,
     "hook": "Everyone in the silo knows the one rule. Someone always breaks it.",
     "slug": "silo"
+  },
+  {
+    "id": "011",
+    "title": "Song of a Nation",
+    "author": "Robert Harris",
+    "category": "memoir-bio",
+    "fiction": false,
+    "hook": "The man who wrote \"O Canada,\" and the long fight to make it ours.",
+    "slug": "song-of-a-nation"
   }
 ]
