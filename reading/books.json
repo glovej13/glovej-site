@@ -97,5 +97,14 @@
     "fiction": false,
     "hook": "The man who wrote \"O Canada,\" and the long fight to make it ours.",
     "slug": "song-of-a-nation"
+  },
+  {
+    "id": "012",
+    "title": "The Robot Novels",
+    "author": "Isaac Asimov",
+    "category": "sci-fi",
+    "fiction": true,
+    "hook": "He couldn't predict our technology, but he understood people.",
+    "slug": "the-robot-novels"
   }
 ]
